@@ -84,7 +84,6 @@ This shows consistency, and as before, the `csErrorHandler` was called exactly 6
 These can be done at any time, independent of the deeper technical work listed below. They are in order of most simple to least simple.
 
 * [CS - Optimization: Remove outdated iisnode.yaml settings](https://www7.v1host.com/V1Production/story.mvc/Summary?oidToken=Story:1001231)
-* [CS Optimization: Disable session affinity cookie ARR](https://www7.v1host.com/V1Production/story.mvc/Summary?oidToken=Story:1018409)
 * [CS Optimization: Serve static files from IIS	CS Optimization: Serve static files from IIS](https://www7.v1host.com/V1Production/story.mvc/Summary?oidToken=Story:1018414)
 
 ### Deeper Stories Prereqs
