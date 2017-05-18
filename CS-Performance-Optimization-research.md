@@ -87,9 +87,9 @@ These can be done at any time, independent of the deeper technical work listed b
 * [CS Optimization: Serve static files from IIS	CS Optimization: Serve static files from IIS](https://www7.v1host.com/V1Production/story.mvc/Summary?oidToken=Story:1018414)
 
 ### Deeper Stories Prereqs
-* TODO: Remove the offensive `util.inspect` line from `csErrorHandler` -- This gives us the biggest bang for the least work, dramatically reducing the amount of time the Node process needs to create logs in `csErrorHandler`
-* TODO: Make `instanceAuthenticator`, `instanceToDigestValidator`, and `instanceToInboxValidator` return Promises, and wrap them in server.js with `catchAsyncErrors`
-* TODO: Make `commitsCreate` return its Promise and utilize `catchAsyncErrors` around it, since this is where the vast majority of production-errors take place due to unrecognized payloads, such as Bitbucket Pull-Request
+* S-62662: Remove the offensive `util.inspect` line from `csErrorHandler` -- This gives us the biggest bang for the least work, dramatically reducing the amount of time the Node process needs to create logs in `csErrorHandler`
+* S-62662: Make `instanceAuthenticator`, `instanceToDigestValidator`, and `instanceToInboxValidator` return Promises, and wrap them in server.js with `catchAsyncErrors`
+* TODO (in S-62662): Make `commitsCreate` return its Promise and utilize `catchAsyncErrors` around it, since this is where the vast majority of production-errors take place due to unrecognized payloads, such as Bitbucket Pull-Request
 * Upgrade Node and NPM version together -- may require some fancy manual removal of `node_modules` folder at the Kudu Console level in order for Azure to re-fetch the modules for the appropriate Node and NPM levels. Crazy, I know.
   * TODO: combine the two existing stories into one
 
